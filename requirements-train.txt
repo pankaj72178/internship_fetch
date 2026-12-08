@@ -1,0 +1,7 @@
+# Only for fine-tuning (needs a GPU)
+-r requirements.txt
+datasets
+peft
+trl
+transformers
+torch

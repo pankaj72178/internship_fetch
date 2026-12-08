@@ -1,0 +1,37 @@
+# --- Secrets: never commit these ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials*.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# --- Local data (may contain scraped text or personal data) ---
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.log
+sft_*.jsonl
+gold*.jsonl
+data/
+
+# --- Training outputs ---
+out-*/
+checkpoints/
+wandb/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/

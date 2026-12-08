@@ -1,0 +1,9 @@
+# Core runtime. Pin exact versions with `pip freeze > requirements.lock` once it works,
+# and run `pip-audit` regularly.
+anthropic
+pydantic
+requests
+beautifulsoup4
+fastapi
+uvicorn
+scikit-learn
