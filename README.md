@@ -177,7 +177,3 @@ Before exposing the API publicly, add authentication and rate limiting.
 ## Responsible use
 
 Use only official feeds or sources whose terms allow automated access, respect `robots.txt` and rate limits, and stop on HTTP 429. Do not scrape job sites that forbid it.
-
-## License
-
-Add a license of your choice (e.g. MIT) before publishing.
