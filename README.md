@@ -46,7 +46,7 @@ The language model is used in **step 3 only**. Every other step is ordinary, det
 Requires **Python 3.11+** and an Anthropic API key.
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/pankaj72178/internship_fetch.git
 cd internship_agent
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
